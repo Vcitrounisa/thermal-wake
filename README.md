@@ -5,7 +5,7 @@ layer described by the non-linear, weakly non-local Guyer–Krumhansl
 equations, accompanying
 
 > I. Carlomagno, A. Sellitto, N. Geracitano, V. Citro,
-> *Thermal shadows in non-linear phonon hydrodynamics: Stokes-like heat-flux
+> *Thermal shadows in phonon hydrodynamics: Stokes-like heat-flux
 > wakes past a bluff body*, submitted to Proc. R. Soc. A (2026).
 
 The equations are discretised with explicit finite differences on a
