@@ -1,8 +1,6 @@
-# Gk-thermal-wake
-
 Solver and studies for the heat-flux wake past a square obstacle in a thin
-layer described by the non-linear, weakly non-local Guyer–Krumhansl
-equations, accompanying
+layer described by the non-linear, weakly non-local equations of
+Guyer–Krumhansl type, accompanying
 
 > I. Carlomagno, A. Sellitto, N. Geracitano, V. Citro,
 > *Thermal shadows in phonon hydrodynamics: Stokes-like heat-flux
@@ -12,7 +10,7 @@ The equations are discretised with explicit finite differences on a
 staggered (MAC) grid: the temperature sits at the centres of the energy
 control volumes and the heat-flux components on their faces.  Only the
 physical boundary data are imposed (temperatures at the two ends,
-adiabatic free-slip walls, `h = 0` on the obstacle); there is no boundary
+adiabatic specular walls, `h = 0` on the obstacle); there is no boundary
 condition on the temperature at the walls or inside the obstacle, and no
 odd–even mode.  The method is described in [NUMERICS.md](NUMERICS.md).
 
